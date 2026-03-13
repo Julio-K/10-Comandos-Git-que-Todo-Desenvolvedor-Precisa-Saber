@@ -1,0 +1,76 @@
+Lista rápida: comandos essenciais do Git
+
+
+1️⃣ Inicializar um repositório
+Comece o versionamento do projeto.
+
+git init
+
+2️⃣ Clonar um repositório
+Baixa um projeto existente para sua máquina.
+
+git clone URL_DO_REPOSITORIO
+
+Exemplo:
+
+git clone https://github.com/usuario/projeto.git
+
+3️⃣ Verificar alterações no projeto
+Mostra arquivos modificados ou novos.
+
+git status
+
+4️⃣ Adicionar arquivos para commit
+Prepara as alterações para serem salvas.
+
+git add .
+
+ou
+
+git add nome-do-arquivo
+
+5️⃣ Criar um commit
+Salva as alterações no histórico.
+
+git commit -m "mensagem do commit"
+
+6️⃣ Ver histórico de commits
+Mostra todas as alterações do projeto.
+
+git log
+
+7️⃣ Criar uma nova branch
+Permite desenvolver novas funcionalidades sem afetar o código principal.
+
+git branch nome-da-branch
+
+8️⃣ Trocar de branch
+Muda para outra linha de desenvolvimento.
+
+git switch nome-da-branch
+
+ou
+
+git checkout nome-da-branch
+
+9️⃣ Enviar mudanças para o repositório remoto
+Publica suas alterações no GitHub ou outro serviço.
+
+git push origin main
+
+🔟 Atualizar o projeto com mudanças do remoto
+Baixa alterações feitas por outros desenvolvedores.
+
+git pull
+
+Dica de ouro para iniciantes
+90% do uso diário do Git envolve apenas estes comandos:
+
+git status
+git add .
+git commit -m "mensagem"
+git pull
+git push
+
+
+
